@@ -35,9 +35,3 @@ docker compose up -d
 cd client && pip install -r requirements.txt
 python mainGui.py
 ```
-
-
-
-
-
-
